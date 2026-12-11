@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# API secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Generated model files
+models/*.pkl
+models/*.joblib
+
+# Temporary files
+*.log
+.DS_Store
+
+# Backup files
+app/Home_backup.py
+app/pages_backup/
+
+# Temporary Gemini test
+test_gemini.py
