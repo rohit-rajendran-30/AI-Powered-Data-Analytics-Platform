@@ -1,3 +1,4 @@
+
 import sys
 from pathlib import Path
 import streamlit as st
@@ -15,43 +16,18 @@ st.set_page_config(
     layout="wide"
 )
 
-pages_folder = Path(__file__).parent / "pages"
+pages = [
+    st.Page("pages/0_Dashboard.py", title="Home", icon="🏠", url_path="dashboard", default=True),
+    st.Page("data_workspace.py", title="Data Workspace", icon="📊", url_path="data-workspace"),
+    st.Page("data_preparation.py", title="Data Preparation", icon="🧹", url_path="data-preparation"),
+    st.Page("business_analytics.py", title="Business Analytics", icon="📈", url_path="business-analytics"),
+    st.Page("ai_assistant.py", title="AI Assistant", icon="🤖", url_path="ai-assistant"),
+    st.Page("ml_studio.py", title="ML Studio", icon="🧠", url_path="ml-studio"),
+    st.Page("anomaly_detection.py", title="Anomaly Detection", icon="🔍", url_path="anomaly-detection"),
+    st.Page("report_generator.py", title="Report Generator", icon="📄", url_path="report-generator")
+]
 
-page_files = sorted(
-    pages_folder.glob("*.py"),
-    key=lambda p: int(p.stem.split("_")[0])
-    if p.stem.split("_")[0].isdigit() else 999
-)
-
-pages = []
-
-for page_file in page_files:
-    if page_file.stem.startswith("0_"):
-        title = "Home"
-        icon = "🏠"
-    else:
-        title = page_file.stem.split("_", 1)[1].replace("_", " ")
-        icon = "📊"
-
-    pages.append(
-    st.Page(
-        f"pages/{page_file.name}",
-        title=title,
-        icon=icon,
-        url_path=(
-            "dashboard"
-            if page_file.stem.startswith("0_")
-            else page_file.stem.lower()
-        ),
-        default=page_file.stem.startswith("0_")
-    )
-)
-
-navigation = st.navigation(
-    pages,
-    position="sidebar"
-)
+navigation = st.navigation(pages, position="sidebar")
 
 apply_global_styles()
-
 navigation.run()

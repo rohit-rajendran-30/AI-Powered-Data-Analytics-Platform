@@ -1,40 +1,101 @@
 # AI-Powered Data Analytics Platform
 
-An intelligent, interactive data analytics platform built with **Python and Streamlit**, combining business intelligence, machine learning, predictive analytics, and Google Gemini AI to help users explore datasets and generate actionable insights.
+An interactive data analytics platform built with **Python and Streamlit**, combining business intelligence, data preparation, machine learning, anomaly detection, and Google Gemini AI in one workspace.
+
+Users can upload datasets, explore business performance, clean data, train machine learning models, generate predictions, detect anomalies, and create professional PDF reports.
 
 ## 🚀 Project Overview
 
-The AI-Powered Data Analytics Platform is designed to simplify data analysis for beginners, analysts, and business users.
+The AI-Powered Data Analytics Platform is designed for beginners, data analysts, and business users who want to perform data analysis and machine learning without switching between multiple tools.
 
-Users can upload datasets, explore data, clean and preprocess information, train machine learning models, make predictions, detect anomalies, and interact with their datasets using AI.
-
-The platform brings multiple data analytics and AI capabilities together in one workspace.
+The application brings eight major capabilities together in a single interface, using a shared dataset workspace.
 
 ## ✨ Key Features
 
-### 📊 Business Intelligence & Data Analytics
-- Dataset Explorer
-- Overview Dashboard
-- AI-Powered Data Insights
-- AI Data Visualization
-- Automated Data Cleaning
-- Report Generator
+### 1. 🏠 Home
+- Application landing page.
+- Dataset upload and overview.
+- Key dataset information and summary.
 
-### 🤖 Artificial Intelligence
-- AI Data Assistant
-- AI Business Recommendations
-- AI-Powered Anomaly Detection
-- AI Dataset Chat
+### 2. 📊 Data Workspace
+- Dataset overview and exploration.
+- Data preview and statistical summaries.
+- Interactive visualizations.
+- Bar, line, scatter, histogram, box, pie, and heatmap charts.
+- Data filtering and export options.
 
-### 🧠 Machine Learning
-- AutoML Model Training
-- ML Model Comparison
-- Model Prediction Playground
-- Customer Segmentation
-- Sales Forecasting
-- Smart Data Preprocessing
+### 3. 🧹 Data Preparation
+- Automated data quality analysis.
+- Missing-value handling.
+- Duplicate record removal.
+- Date conversion.
+- Feature selection.
+- Train/test splitting.
+- Missing-value imputation, encoding, scaling, and outlier handling.
 
-## 🛠️ Technologies Used
+### 4. 📈 Business Analytics
+- Business performance dashboard.
+- Sales forecasting.
+- Customer segmentation using K-Means clustering.
+- AI-powered business recommendations.
+- Category, regional, and sales trend analysis.
+
+### 5. 🤖 AI Assistant
+- Ask questions about data using natural language.
+- Chat with uploaded datasets.
+- Generate AI-powered business insights.
+- Gemini-powered analysis and recommendations.
+
+### 6. 🧠 ML Studio
+- Automated machine learning model training.
+- Classification and regression workflows.
+- Model comparison and evaluation.
+- Feature importance analysis.
+- Prediction playground.
+- Prediction history and CSV export.
+
+### 7. 🔍 Anomaly Detection
+- Detect unusual data patterns using Isolation Forest.
+- Select numerical features.
+- Configure anomaly detection sensitivity.
+- Visualize detected anomalies.
+- Export anomaly results.
+- Generate AI explanations.
+
+### 8. 📄 Report Generator
+- Dataset and business KPI summaries.
+- Configurable report sections.
+- Category and regional analysis.
+- Business insights.
+- Professional PDF report generation and download.
+
+## 🖥️ Application Screenshots
+
+### Home
+![Home](screenshots/Home.png)
+
+### Data Workspace
+![Data Workspace](screenshots/Data_Workspace.png)
+
+### Data Preparation
+![Data Preparation](screenshots/Data_Preparation.png)
+
+### Business Analytics
+![Business Analytics](screenshots/Business_Analytics.png)
+
+### AI Assistant
+![AI Assistant](screenshots/AI_Assistant.png)
+
+### ML Studio
+![ML Studio](screenshots/Model_Comparison.png)
+
+### Anomaly Detection
+![Anomaly Detection](screenshots/Anomaly_Detection.png)
+
+### Report Generator
+![Report Generator](screenshots/Report_Generator.png)
+
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -42,46 +103,24 @@ The platform brings multiple data analytics and AI capabilities together in one 
 | Streamlit | Interactive web application |
 | Pandas | Data manipulation and analysis |
 | NumPy | Numerical computing |
-| Scikit-learn | Machine learning |
+| Scikit-learn | Machine learning and preprocessing |
 | Plotly | Interactive visualizations |
-| Google Gemini AI | AI-powered analysis and recommendations |
-| PostgreSQL | Database and SQL analytics |
-| Power BI | Business intelligence dashboards |
+| Google Gemini AI | AI-powered insights and recommendations |
 | ReportLab | PDF report generation |
+| OpenPyXL | Excel export support |
 
-## 🧠 Machine Learning Models
+## 🧠 Machine Learning Capabilities
 
-The platform supports classification and regression tasks using:
+The platform supports:
 
-- Logistic Regression
-- Linear Regression
-- Decision Tree
-- Random Forest
-- Gradient Boosting
-
-It also provides model evaluation metrics, training time comparisons, feature importance, and prediction capabilities.
-
-## 📈 Project Capabilities
-
-- Upload and explore datasets.
-- Identify missing values and duplicate records.
-- Perform automated data cleaning.
-- Prepare data for machine learning.
-- Generate interactive charts and visualizations.
-- Forecast future sales trends.
-- Segment customers using clustering.
-- Train and compare machine learning models.
-- Detect unusual data patterns.
-- Generate AI-powered business insights.
-- Ask natural-language questions about datasets.
-- Export analytical reports.
-
-## 🖥️ Application Screenshots
-
-### Dashboard
-![Superstore Dashboard](screenshots/Dashboard/Superstore_Dashboard.png)
-
-*Power BI dashboard included in the project.*
+- Classification and regression model training.
+- Model performance comparison.
+- Accuracy and other evaluation metrics, depending on the task.
+- Feature importance analysis.
+- Prediction using trained models.
+- Customer segmentation with K-Means.
+- Sales forecasting using Linear Regression.
+- Anomaly detection using Isolation Forest.
 
 ## 📂 Project Structure
 
@@ -93,44 +132,35 @@ AI-Powered-Data-Analytics-Platform/
 │
 ├── app/
 │   ├── Home.py
+│   ├── data_workspace.py
+│   ├── data_preparation.py
+│   ├── business_analytics.py
+│   ├── ai_assistant.py
+│   ├── ml_studio.py
+│   ├── anomaly_detection.py
+│   ├── report_generator.py
 │   └── pages/
-│       ├── 0_Dashboard.py
-│       ├── 1_Dataset_Explorer.py
-│       ├── 2_Sales_Forecasting.py
-│       ├── 3_Customer_Segmentation.py
-│       ├── 4_AI_Data_Assistant.py
-│       ├── 5_Overview_Dashboard.py
-│       ├── 6_Report_Generator.py
-│       ├── 7_AI_Business_Recommendations.py
-│       ├── 8_AI_Anomaly_Detection.py
-│       ├── 9_ML_Model_Comparison.py
-│       ├── 10_Model_Prediction_Playground.py
-│       ├── 11_Automated_Data_Cleaning.py
-│       ├── 12_AI_Data_Visualization.py
-│       ├── 13_AI_Data_Insights.py
-│       ├── 14_AI_Dataset_Chat.py
-│       ├── 15_Smart_Data_Preprocessing.py
-│       └── 16_AutoML_Model_Training.py
+│       └── 0_Dashboard.py
 │
 ├── src/
 │   ├── dataset_manager.py
 │   └── ui.py
 │
-├── sql/
-│   └── 01_sales_performance_analysis.sql
-│
-├── powerbi/
-│   └── Superstore_Sales_Analytics_Dashboard.pbix
-│
 ├── screenshots/
-│   └── Dashboard/
-│       └── Superstore_Dashboard.png
+│   ├── Home.png
+│   ├── Data_Workspace.png
+│   ├── Data_Preparation.png
+│   ├── Business_Analytics.png
+│   ├── AI_Assistant.png
+│   ├── Model_Comparison.png
+│   ├── Anomaly_Detection.png
+│   └── Report_Generator.png
 │
 ├── .gitignore
-├── README.md
-├── apply_ui_to_pages.py
-└── setup_navigation.py
+└── README.md
 ```
+
+Original feature pages and local backup files are retained separately and are not part of the main eight-page navigation.
 
 ## ⚙️ Installation and Setup
 
@@ -168,9 +198,9 @@ pip install streamlit pandas numpy scikit-learn plotly google-genai reportlab op
 
 ### 6. Configure Gemini API
 
-Create a file named `secrets.toml` inside the `.streamlit` folder.
+Create a `.streamlit` folder if it does not already exist.
 
-Add your Gemini API key:
+Inside it, create a file named `secrets.toml`:
 
 ```toml
 GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
@@ -186,25 +216,25 @@ Get an API key from [Google AI Studio](https://aistudio.google.com/).
 streamlit run app/Home.py
 ```
 
-Open the local URL displayed in your terminal to access the application.
+Open the local URL displayed in your terminal.
 
 ## 📊 Sample Dataset
 
-The project has been tested using the **Sample Superstore** dataset.
+The platform has been tested using the **Sample Superstore** dataset.
 
 - Records: 9,994
 - Period: 2014–2017
 - Format: CSV
 
-Users can also upload their own datasets for analysis.
+Users can upload their own datasets for analysis.
 
 ## 🎯 Project Objectives
 
-- Make data analytics more accessible.
-- Combine traditional business intelligence with AI.
+- Make data analytics accessible through an interactive application.
+- Combine business intelligence with artificial intelligence.
 - Simplify machine learning workflows.
-- Generate meaningful insights from datasets.
-- Provide an interactive analytics workspace.
+- Generate meaningful insights from uploaded datasets.
+- Provide a unified workspace for data analysis and reporting.
 
 ## 👨‍💻 Author
 

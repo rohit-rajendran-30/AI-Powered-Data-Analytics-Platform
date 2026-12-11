@@ -33,3 +33,8 @@ app/pages_backup/
 
 # Temporary Gemini test
 test_gemini.py
+
+# Consolidation backups and legacy folders
+*.zip
+powerbi/
+sql/
