@@ -1,77 +1,121 @@
-# Superstore Sales Analytics Dashboard
+# AI-Powered Data Analytics Platform
 
-A Data Analyst portfolio project using PostgreSQL, Excel and Power BI to analyze sales performance, profitability, regional trends and business insights.
+An intelligent, interactive data analytics platform built with **Python and Streamlit**, combining business intelligence, machine learning, predictive analytics, and Google Gemini AI to help users explore datasets and generate actionable insights.
 
-## Project Overview
+## 🚀 Project Overview
 
-This project analyzes the Sample Superstore dataset containing 9,994 records from 2014 to 2017.
+The AI-Powered Data Analytics Platform is designed to simplify data analysis for beginners, analysts, and business users.
 
-The objective is to identify sales trends, evaluate profitability, compare product categories and regions, and provide actionable business insights through an interactive Power BI dashboard.
+Users can upload datasets, explore data, clean and preprocess information, train machine learning models, make predictions, detect anomalies, and interact with their datasets using AI.
 
-## Tools & Technologies
+The platform brings multiple data analytics and AI capabilities together in one workspace.
 
-- PostgreSQL 18 – Data storage, cleaning and SQL analysis
-- pgAdmin 4 – Database management
-- Microsoft Excel – Data inspection
-- Power BI Desktop – Interactive dashboard and visualization
-- SQL – Data analysis and business insights
+## ✨ Key Features
 
-## Dataset
+### 📊 Business Intelligence & Data Analytics
+- Dataset Explorer
+- Overview Dashboard
+- AI-Powered Data Insights
+- AI Data Visualization
+- Automated Data Cleaning
+- Report Generator
 
-- Dataset: Sample Superstore
-- Records: 9,994
-- Period: 2014–2017
-- Source: Kaggle Sample Superstore dataset
+### 🤖 Artificial Intelligence
+- AI Data Assistant
+- AI Business Recommendations
+- AI-Powered Anomaly Detection
+- AI Dataset Chat
 
-## Data Cleaning
+### 🧠 Machine Learning
+- AutoML Model Training
+- ML Model Comparison
+- Model Prediction Playground
+- Customer Segmentation
+- Sales Forecasting
+- Smart Data Preprocessing
 
-- Imported 9,994 records into PostgreSQL.
-- Created raw and cleaned tables.
-- Checked duplicate records and missing values.
-- Validated dates and numerical fields.
-- Retained loss-making transactions.
-- Created calculated columns for profit margin and shipping days.
+## 🛠️ Technologies Used
 
-## Key Performance Indicators
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web application |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computing |
+| Scikit-learn | Machine learning |
+| Plotly | Interactive visualizations |
+| Google Gemini AI | AI-powered analysis and recommendations |
+| PostgreSQL | Database and SQL analytics |
+| Power BI | Business intelligence dashboards |
+| ReportLab | PDF report generation |
 
-| Metric | Result |
-|---|---:|
-| Total Sales | $2,297,201.07 |
-| Total Profit | $286,397.79 |
-| Total Orders | 5,009 |
-| Profit Margin | 12.47% |
+## 🧠 Machine Learning Models
 
-## Key Business Insights
+The platform supports classification and regression tasks using:
 
-1. Technology generated the highest sales and profit among the three categories.
-2. Furniture had the lowest profit margin at 2.49%.
-3. The West region recorded the highest sales and profit.
-4. Tables and Bookcases generated negative overall profit.
-5. Higher discount levels were frequently associated with negative profits.
-6. November 2017 recorded the highest monthly sales.
+- Logistic Regression
+- Linear Regression
+- Decision Tree
+- Random Forest
+- Gradient Boosting
 
-## Power BI Dashboard
-![Superstore Sales Analytics Dashboard](screenshots/Dashboard/Superstore_Dashboard.png)
-The interactive dashboard includes:
+It also provides model evaluation metrics, training time comparisons, feature importance, and prediction capabilities.
 
-- Total Sales
-- Total Profit
-- Total Orders
-- Overall Profit Margin
-- Sales by Category
-- Profit by Region
-- Monthly Sales Trend
-- Sales by Segment
-- Profit by Subcategory
-- Profit Margin by Category
-- Order Date and Region slicers
+## 📈 Project Capabilities
 
-## Project Structure
+- Upload and explore datasets.
+- Identify missing values and duplicate records.
+- Perform automated data cleaning.
+- Prepare data for machine learning.
+- Generate interactive charts and visualizations.
+- Forecast future sales trends.
+- Segment customers using clustering.
+- Train and compare machine learning models.
+- Detect unusual data patterns.
+- Generate AI-powered business insights.
+- Ask natural-language questions about datasets.
+- Export analytical reports.
+
+## 🖥️ Application Screenshots
+
+### Dashboard
+![Superstore Dashboard](screenshots/Dashboard/Superstore_Dashboard.png)
+
+*Power BI dashboard included in the project.*
+
+## 📂 Project Structure
 
 ```text
-superstore-sales-dashboard/
+AI-Powered-Data-Analytics-Platform/
 │
-├── data/
+├── .streamlit/
+│   └── config.toml
+│
+├── app/
+│   ├── Home.py
+│   └── pages/
+│       ├── 0_Dashboard.py
+│       ├── 1_Dataset_Explorer.py
+│       ├── 2_Sales_Forecasting.py
+│       ├── 3_Customer_Segmentation.py
+│       ├── 4_AI_Data_Assistant.py
+│       ├── 5_Overview_Dashboard.py
+│       ├── 6_Report_Generator.py
+│       ├── 7_AI_Business_Recommendations.py
+│       ├── 8_AI_Anomaly_Detection.py
+│       ├── 9_ML_Model_Comparison.py
+│       ├── 10_Model_Prediction_Playground.py
+│       ├── 11_Automated_Data_Cleaning.py
+│       ├── 12_AI_Data_Visualization.py
+│       ├── 13_AI_Data_Insights.py
+│       ├── 14_AI_Dataset_Chat.py
+│       ├── 15_Smart_Data_Preprocessing.py
+│       └── 16_AutoML_Model_Training.py
+│
+├── src/
+│   ├── dataset_manager.py
+│   └── ui.py
+│
 ├── sql/
 │   └── 01_sales_performance_analysis.sql
 │
@@ -82,33 +126,94 @@ superstore-sales-dashboard/
 │   └── Dashboard/
 │       └── Superstore_Dashboard.png
 │
-├── docs/
-│
-└── README.md
+├── .gitignore
+├── README.md
+├── apply_ui_to_pages.py
+└── setup_navigation.py
 ```
 
-## How to Use This Project
+## ⚙️ Installation and Setup
 
-1. Download the project repository.
-2. Download the Sample Superstore dataset from Kaggle.
-3. Create a PostgreSQL database named `superstore_db`.
-4. Import the dataset and execute the SQL scripts.
-5. Open the Power BI dashboard file.
-6. Connect Power BI to the PostgreSQL database if prompted.
-7. Explore the dashboard using the available slicers.
+### 1. Clone the Repository
 
-## Skills Demonstrated
+```bash
+git clone https://github.com/rohit-rajendran-30/AI-Powered-Data-Analytics-Platform.git
+```
 
-- SQL querying and data analysis
-- Data cleaning and validation
-- PostgreSQL database management
-- Business intelligence
-- Power BI dashboard development
-- Data visualization
-- Business insights and reporting
+### 2. Navigate to the Project Folder
 
-## Author
+```bash
+cd AI-Powered-Data-Analytics-Platform
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install streamlit pandas numpy scikit-learn plotly google-genai reportlab openpyxl
+```
+
+### 6. Configure Gemini API
+
+Create a file named `secrets.toml` inside the `.streamlit` folder.
+
+Add your Gemini API key:
+
+```toml
+GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
+```
+
+Get an API key from [Google AI Studio](https://aistudio.google.com/).
+
+**Important:** Never upload your API key or `secrets.toml` file to GitHub.
+
+### 7. Run the Application
+
+```bash
+streamlit run app/Home.py
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## 📊 Sample Dataset
+
+The project has been tested using the **Sample Superstore** dataset.
+
+- Records: 9,994
+- Period: 2014–2017
+- Format: CSV
+
+Users can also upload their own datasets for analysis.
+
+## 🎯 Project Objectives
+
+- Make data analytics more accessible.
+- Combine traditional business intelligence with AI.
+- Simplify machine learning workflows.
+- Generate meaningful insights from datasets.
+- Provide an interactive analytics workspace.
+
+## 👨‍💻 Author
 
 **Rohit R**
 
-Aspiring Data Analyst | SQL | Excel | Power BI | PostgreSQL
+B.E. Computer Science and Engineering
+
+Aspiring Data Analyst | Python | SQL | Machine Learning | Power BI | AI
+
+## 🔗 GitHub Repository
+
+[AI-Powered Data Analytics Platform](https://github.com/rohit-rajendran-30/AI-Powered-Data-Analytics-Platform)
