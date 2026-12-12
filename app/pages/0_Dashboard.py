@@ -198,6 +198,28 @@ st.caption(
     "Upload your dataset once to make it available across the platform."
 )
 
+sample_csv = """Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+2026-01-05,2026-01-08,Second Class,C001,John Smith,Consumer,United States,New York,New York,East,P001,Technology,Phones,Smartphone,850,2,0.05,120
+2026-01-07,2026-01-10,Standard Class,C002,Mary Jones,Corporate,United States,Los Angeles,California,West,P002,Furniture,Chairs,Office Chair,250,3,0.10,35
+2026-01-10,2026-01-12,First Class,C003,David Lee,Home Office,United States,Chicago,Illinois,Central,P003,Office Supplies,Paper,Printer Paper,45,5,0,15
+2026-01-12,2026-01-15,Second Class,C004,Sarah Brown,Consumer,United States,Houston,Texas,Central,P004,Technology,Accessories,Keyboard,75,2,0.05,18
+2026-01-15,2026-01-18,Standard Class,C005,James Wilson,Corporate,United States,Seattle,Washington,West,P005,Furniture,Tables,Study Table,320,1,0.15,-20
+2026-01-18,2026-01-20,First Class,C006,Emma Davis,Consumer,United States,Boston,Massachusetts,East,P006,Office Supplies,Binders,File Binder,30,4,0,12
+2026-01-20,2026-01-23,Second Class,C007,Robert Taylor,Home Office,United States,Dallas,Texas,Central,P007,Technology,Phones,Mobile Phone,650,1,0.10,80
+2026-01-22,2026-01-25,Standard Class,C008,Lisa Martin,Consumer,United States,Miami,Florida,South,P008,Furniture,Bookcases,Bookshelf,180,2,0.05,25
+2026-01-25,2026-01-27,First Class,C009,Michael Clark,Corporate,United States,Denver,Colorado,West,P009,Office Supplies,Storage,Storage Box,55,3,0,20
+2026-01-28,2026-01-31,Second Class,C010,Anna White,Consumer,United States,Atlanta,Georgia,South,P010,Technology,Accessories,Mouse,40,2,0.05,10
+"""
+
+st.download_button(
+    label="⬇️ Download Sample Sales Dataset (CSV)",
+    data=sample_csv,
+    file_name="sample_sales_dataset.csv",
+    mime="text/csv",
+    use_container_width=True
+)
+
+
 uploaded_file = st.file_uploader(
     "Choose a CSV or Excel file",
     type=["csv", "xlsx"],
