@@ -1042,7 +1042,11 @@ with recommendations_tab:
                         text_auto=".2s"
                     )
                     fig.update_layout(showlegend=False)
-                    st.plotly_chart(fig, use_container_width=True)
+                    st.plotly_chart(
+    fig,
+    use_container_width=True,
+    key="category_sales_chart"
+)
 
                 with chart2:
                     fig = px.bar(
@@ -1055,8 +1059,11 @@ with recommendations_tab:
                         template="plotly_dark",
                         text_auto=".2s"
                     )
-                    st.plotly_chart(fig, use_container_width=True)
-
+                    st.plotly_chart(
+    fig,
+    use_container_width=True,
+    key="category_profit_chart"
+)
                 st.dataframe(
                     category_summary.round(2),
                     use_container_width=True,
@@ -1106,7 +1113,11 @@ with recommendations_tab:
                         title="Regional Profit Performance",
                         template="plotly_dark"
                     )
-                    st.plotly_chart(fig, use_container_width=True)
+                    st.plotly_chart(
+    fig,
+    use_container_width=True,
+    key="regional_profit_chart"
+)
 
                 st.dataframe(
                     region_summary.round(2),
